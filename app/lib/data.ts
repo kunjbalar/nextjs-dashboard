@@ -174,9 +174,7 @@ export async function fetchCustomers() {
         id,
         name
       FROM customers
-      ORDER BY name ASC
-    `;
-
+      ORDER BY name ASC`;
     return customers;
   } catch (err) {
     console.error('Database Error:', err);
